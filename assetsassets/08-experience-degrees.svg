@@ -1,0 +1,107 @@
+<svg width="1200" height="475" viewBox="0 0 1200 475" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <g transform="translate(4, 4)">
+    <rect x="10" y="10" width="380" height="455" fill="#141413" />
+    <rect x="0" y="0" width="380" height="455" fill="#FAF8F4" stroke="#141413" stroke-width="2.5" />
+
+    <rect x="22" y="22" width="336" height="28" fill="#C85028" />
+    <text x="36" y="40" fill="#FAF8F4" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.5">06  •  ACADEMIC DEGREES</text>
+
+    <g transform="translate(145, 70)">
+      <animateTransform attributeName="transform" type="translate" values="145,70; 145,62; 145,70" dur="3s" repeatCount="indefinite" />
+      <polygon points="45,0 90,22 45,44 0,22" fill="#FDBA74" stroke="#141413" stroke-width="1.8" />
+      <polygon points="0,22 45,44 45,72 0,50" fill="#C85028" stroke="#141413" stroke-width="1.8" />
+      <polygon points="90,22 45,44 45,72 90,50" fill="#D97706" stroke="#141413" stroke-width="1.8" />
+    </g>
+
+    <g transform="translate(22, 164)">
+      <rect x="5" y="5" width="332" height="120" fill="#141413" />
+      <rect x="0" y="0" width="332" height="120" fill="#F6F2EA" stroke="#141413" stroke-width="1.6" />
+      <text x="16" y="24" fill="#C85028" font-family="monospace" font-size="11" font-weight="800">2024 – 2026  •  POSTGRADUATE</text>
+      <text x="16" y="52" fill="#141413" font-family="Georgia, serif" font-size="18" font-weight="700">Master of Computer Applications</text>
+      <text x="16" y="74" fill="#141413" font-family="Georgia, serif" font-size="17" font-weight="700">(MCA)</text>
+      <text x="16" y="102" fill="#4A4741" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12.5">Hindustan Institute of Technology &amp; Science</text>
+    </g>
+
+    <g transform="translate(22, 304)">
+      <rect x="5" y="5" width="332" height="120" fill="#141413" />
+      <rect x="0" y="0" width="332" height="120" fill="#F6F2EA" stroke="#141413" stroke-width="1.6" />
+      <text x="16" y="24" fill="#059669" font-family="monospace" font-size="11" font-weight="800">2021 – 2024  •  UNDERGRADUATE</text>
+      <text x="16" y="52" fill="#141413" font-family="Georgia, serif" font-size="18" font-weight="700">B.Sc. Computer Science</text>
+      <text x="16" y="78" fill="#4A4741" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="13">St. Xavier's College (Autonomous)</text>
+      <text x="16" y="102" fill="#4A4741" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12.5">Tirunelveli, Tamil Nadu</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(410, 4)">
+    <rect x="10" y="10" width="380" height="455" fill="#141413" />
+    <rect x="0" y="0" width="380" height="455" fill="#FAF8F4" stroke="#141413" stroke-width="2.5" />
+
+    <rect x="22" y="22" width="336" height="28" fill="#059669" />
+    <text x="36" y="40" fill="#FAF8F4" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.5">07  •  FIELD EXPERIENCE</text>
+
+    <g transform="translate(145, 70)">
+      <animateTransform attributeName="transform" type="translate" values="145,70; 145,62; 145,70" dur="3.4s" repeatCount="indefinite" />
+      <polygon points="45,0 90,22 45,44 0,22" fill="#6EE7B7" stroke="#141413" stroke-width="1.8" />
+      <polygon points="0,22 45,44 45,72 0,50" fill="#059669" stroke="#141413" stroke-width="1.8" />
+      <polygon points="90,22 45,44 45,72 90,50" fill="#1D4ED8" stroke="#141413" stroke-width="1.8" />
+    </g>
+
+    <g transform="translate(22, 164)">
+      <rect x="5" y="5" width="332" height="124" fill="#141413" />
+      <rect x="0" y="0" width="332" height="124" fill="#F6F2EA" stroke="#141413" stroke-width="1.6" />
+      <text x="16" y="24" fill="#059669" font-family="monospace" font-size="11" font-weight="800">AUG 2025 – OCT 2025</text>
+      <text x="16" y="50" fill="#141413" font-family="Georgia, serif" font-size="17" font-weight="700">Research Intern — AI Systems</text>
+      <text x="16" y="72" fill="#4A4741" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12.5">Hindustan Institute of Technology &amp; Science</text>
+      <text x="16" y="106" fill="#141413" font-family="monospace" font-size="11" font-weight="800">PYTHON • FLASK • RAG • EMBEDDINGS</text>
+    </g>
+
+    <g transform="translate(22, 306)">
+      <rect x="5" y="5" width="332" height="118" fill="#141413" />
+      <rect x="0" y="0" width="332" height="118" fill="#F6F2EA" stroke="#141413" stroke-width="1.6" />
+      <text x="16" y="24" fill="#1D4ED8" font-family="monospace" font-size="11" font-weight="800">APR 2023 – MAY 2023</text>
+      <text x="16" y="50" fill="#141413" font-family="Georgia, serif" font-size="17" font-weight="700">Frontend Development Intern</text>
+      <text x="16" y="72" fill="#4A4741" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12.5">Brassy Technologies, Tirunelveli</text>
+      <text x="16" y="102" fill="#141413" font-family="monospace" font-size="11" font-weight="800">REACT.JS • JAVASCRIPT • RESPONSIVE UI</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(816, 4)">
+    <rect x="10" y="10" width="380" height="455" fill="#141413" />
+    <rect x="0" y="0" width="380" height="455" fill="#FAF8F4" stroke="#141413" stroke-width="2.5" />
+
+    <rect x="22" y="22" width="336" height="28" fill="#6D28D9" />
+    <text x="36" y="40" fill="#FAF8F4" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.5">08  •  CERTIFICATIONS VAULT</text>
+
+    <g transform="translate(145, 70)">
+      <animateTransform attributeName="transform" type="translate" values="145,70; 145,62; 145,70" dur="2.9s" repeatCount="indefinite" />
+      <polygon points="45,0 90,22 45,44 0,22" fill="#DDD6FE" stroke="#141413" stroke-width="1.8" />
+      <polygon points="0,22 45,44 45,72 0,50" fill="#6D28D9" stroke="#141413" stroke-width="1.8" />
+      <polygon points="90,22 45,44 45,72 90,50" fill="#D97706" stroke="#141413" stroke-width="1.8" />
+    </g>
+
+    <g transform="translate(22, 164)">
+      <rect x="4" y="4" width="332" height="54" fill="#141413" />
+      <rect x="0" y="0" width="332" height="54" fill="#F6F2EA" stroke="#141413" stroke-width="1.5" />
+      <text x="16" y="21" fill="#C85028" font-family="monospace" font-size="10.5" font-weight="800">NPTEL  •  SWAYAM</text>
+      <text x="16" y="41" fill="#141413" font-family="Georgia, serif" font-size="14.5" font-weight="700">Programming in Java Certification</text>
+
+      <rect x="4" y="70" width="332" height="54" fill="#141413" />
+      <rect x="0" y="66" width="332" height="54" fill="#F6F2EA" stroke="#141413" stroke-width="1.5" />
+      <text x="16" y="87" fill="#059669" font-family="monospace" font-size="10.5" font-weight="800">IIT PALAKKAD  •  SKILL ORBIT</text>
+      <text x="16" y="107" fill="#141413" font-family="Georgia, serif" font-size="14.5" font-weight="700">Project-Based Technical Training</text>
+
+      <rect x="4" y="136" width="332" height="54" fill="#141413" />
+      <rect x="0" y="132" width="332" height="54" fill="#F6F2EA" stroke="#141413" stroke-width="1.5" />
+      <text x="16" y="153" fill="#6D28D9" font-family="monospace" font-size="10.5" font-weight="800">TCS iON  •  AI PROGRAM</text>
+      <text x="16" y="173" fill="#141413" font-family="Georgia, serif" font-size="14.5" font-weight="700">YUVA AI for All Certification</text>
+
+      <rect x="4" y="202" width="332" height="54" fill="#141413" />
+      <rect x="0" y="198" width="332" height="54" fill="#F6F2EA" stroke="#141413" stroke-width="1.5" />
+      <text x="16" y="219" fill="#1D4ED8" font-family="monospace" font-size="10.5" font-weight="800">RED HAT  •  UDEMY</text>
+      <text x="16" y="239" fill="#141413" font-family="Georgia, serif" font-size="14.5" font-weight="700">RHEL Technical Overview &amp; Java</text>
+    </g>
+  </g>
+</svg>
