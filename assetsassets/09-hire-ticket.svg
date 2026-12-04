@@ -1,0 +1,36 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="12" y="12" width="1180" height="220" fill="#141413" />
+  <rect x="4" y="4" width="1180" height="220" fill="#FAF8F4" stroke="#141413" stroke-width="2.5" />
+
+  
+  <g transform="translate(65, 62)">
+    <animateTransform attributeName="transform" type="translate" values="65,62; 65,52; 65,62" dur="2.8s" repeatCount="indefinite" />
+    <polygon points="48,0 96,24 48,48 0,24" fill="#FDBA74" stroke="#141413" stroke-width="2" />
+    <polygon points="0,24 48,48 48,92 0,68" fill="#C85028" stroke="#141413" stroke-width="2" />
+    <polygon points="96,24 48,48 48,92 96,68" fill="#1D4ED8" stroke="#141413" stroke-width="2" />
+  </g>
+
+  <g transform="translate(1030, 62)">
+    <animateTransform attributeName="transform" type="translate" values="1030,62; 1030,52; 1030,62" dur="3.2s" repeatCount="indefinite" />
+    <polygon points="48,0 96,24 48,48 0,24" fill="#6EE7B7" stroke="#141413" stroke-width="2" />
+    <polygon points="0,24 48,48 48,92 0,68" fill="#059669" stroke="#141413" stroke-width="2" />
+    <polygon points="96,24 48,48 48,92 96,68" fill="#6D28D9" stroke="#141413" stroke-width="2" />
+  </g>
+
+  
+  <g text-anchor="middle">
+    <text x="594" y="36" fill="#6E6A63" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="2">VASANTH RAJ M  •  DISPATCH TICKET  •  TABLE 01</text>
+    <text x="594" y="80" fill="#141413" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="36" font-weight="700">
+      Let's build something <tspan fill="#C85028">intelligent.</tspan>
+    </text>
+    <text x="594" y="114" fill="#4A4741" font-family="monospace" font-size="12" font-weight="800">
+      OPEN TO FULL-TIME ROLES:  AI ENGINEER  •  GENAI DEVELOPER  •  LLM APPLICATION ENGINEER  •  PYTHON BACKEND
+    </text>
+
+    <rect x="334" y="142" width="530" height="46" fill="#141413" />
+    <rect x="328" y="136" width="530" height="46" fill="#C85028" stroke="#141413" stroke-width="2" />
+    <text x="593" y="164" fill="#FAF8F4" font-family="monospace" font-size="13.5" font-weight="800" letter-spacing="1.5">
+      CONFIRM DISPATCH  →  vasanthraj.mathivanan@gmail.com
+    </text>
+  </g>
+</svg>
