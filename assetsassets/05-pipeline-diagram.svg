@@ -1,0 +1,78 @@
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="12" y="12" width="1180" height="310" fill="#141413" />
+  <rect x="4" y="4" width="1180" height="310" fill="#FAF8F4" stroke="#141413" stroke-width="2.5" />
+
+  <rect x="32" y="24" width="490" height="26" fill="#6D28D9" />
+  <text x="46" y="41" fill="#FAF8F4" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.8">03  •  ANIMATED 3D EXECUTION TOPOLOGY</text>
+
+  
+  <line x1="190" y1="185" x2="395" y2="185" stroke="#141413" stroke-width="2.5" stroke-dasharray="6 4" />
+  <line x1="515" y1="165" x2="715" y2="100" stroke="#C85028" stroke-width="2.5" />
+  <line x1="515" y1="185" x2="715" y2="185" stroke="#059669" stroke-width="2.5" />
+  <line x1="515" y1="205" x2="715" y2="262" stroke="#1D4ED8" stroke-width="2.5" />
+  <line x1="815" y1="100" x2="1010" y2="170" stroke="#C85028" stroke-width="2.5" />
+  <line x1="815" y1="185" x2="1010" y2="185" stroke="#059669" stroke-width="2.5" />
+  <line x1="815" y1="262" x2="1010" y2="200" stroke="#1D4ED8" stroke-width="2.5" />
+
+  
+  <circle r="6" fill="#C85028" stroke="#141413" stroke-width="1.5">
+    <animate attributeName="cx" values="190;395" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="185;185" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <circle r="6" fill="#059669" stroke="#141413" stroke-width="1.5">
+    <animate attributeName="cx" values="515;715" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="185;185" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <circle r="6" fill="#6D28D9" stroke="#141413" stroke-width="1.5">
+    <animate attributeName="cx" values="815;1010" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="185;185" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <g transform="translate(80, 132)">
+    <polygon points="55,0 110,28 55,56 0,28" fill="#FDE68A" stroke="#141413" stroke-width="2" />
+    <polygon points="0,28 55,56 55,88 0,60" fill="#D97706" stroke="#141413" stroke-width="2" />
+    <polygon points="110,28 55,56 55,88 110,60" fill="#141413" stroke="#141413" stroke-width="2" />
+    <text x="55" y="114" text-anchor="middle" fill="#141413" font-family="monospace" font-size="11.5" font-weight="900">USER STREAM</text>
+  </g>
+
+  
+  <g transform="translate(395, 126)">
+    <polygon points="60,0 120,30 60,60 0,30" fill="#DDD6FE" stroke="#141413" stroke-width="2" />
+    <polygon points="0,30 60,60 60,96 0,66" fill="#6D28D9" stroke="#141413" stroke-width="2" />
+    <polygon points="120,30 60,60 60,96 120,66" fill="#141413" stroke="#141413" stroke-width="2" />
+    <text x="60" y="122" text-anchor="middle" fill="#6D28D9" font-family="monospace" font-size="11.5" font-weight="900">ORCHESTRATOR</text>
+  </g>
+
+  
+  <g transform="translate(720, 66)">
+    <polygon points="42,0 84,21 42,42 0,21" fill="#FDBA74" stroke="#141413" stroke-width="1.8" />
+    <polygon points="0,21 42,42 42,62 0,41" fill="#C85028" stroke="#141413" stroke-width="1.8" />
+    <polygon points="84,21 42,42 42,62 84,41" fill="#141413" stroke="#141413" stroke-width="1.8" />
+    <text x="150" y="38" fill="#141413" font-family="monospace" font-size="11.5" font-weight="900">LLM REASONING</text>
+  </g>
+
+  
+  <g transform="translate(720, 150)">
+    <polygon points="42,0 84,21 42,42 0,21" fill="#6EE7B7" stroke="#141413" stroke-width="1.8" />
+    <polygon points="0,21 42,42 42,62 0,41" fill="#059669" stroke="#141413" stroke-width="1.8" />
+    <polygon points="84,21 42,42 42,62 84,41" fill="#141413" stroke="#141413" stroke-width="1.8" />
+    <text x="150" y="38" fill="#141413" font-family="monospace" font-size="11.5" font-weight="900">VECTOR RAG</text>
+  </g>
+
+  
+  <g transform="translate(720, 230)">
+    <polygon points="42,0 84,21 42,42 0,21" fill="#93C5FD" stroke="#141413" stroke-width="1.8" />
+    <polygon points="0,21 42,42 42,62 0,41" fill="#1D4ED8" stroke="#141413" stroke-width="1.8" />
+    <polygon points="84,21 42,42 42,62 84,41" fill="#141413" stroke="#141413" stroke-width="1.8" />
+    <text x="150" y="38" fill="#141413" font-family="monospace" font-size="11.5" font-weight="900">TOOL AGENTS</text>
+  </g>
+
+  
+  <g transform="translate(1015, 132)">
+    <polygon points="55,0 110,28 55,56 0,28" fill="#6EE7B7" stroke="#141413" stroke-width="2" />
+    <polygon points="0,28 55,56 55,88 0,60" fill="#059669" stroke="#141413" stroke-width="2" />
+    <polygon points="110,28 55,56 55,88 110,60" fill="#141413" stroke="#141413" stroke-width="2" />
+    <text x="55" y="114" text-anchor="middle" fill="#059669" font-family="monospace" font-size="11.5" font-weight="900">VERIFIED OUTPUT</text>
+  </g>
+</svg>
