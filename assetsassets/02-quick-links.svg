@@ -1,0 +1,46 @@
+<svg width="280" height="68" viewBox="0 0 280 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .btn { display: none; }
+    .btn:target { display: inline; }
+  </style>
+
+  
+  <g id="portfolio" class="btn">
+    <rect x="8" y="8" width="266" height="54" fill="#141413" />
+    <rect x="2" y="2" width="266" height="54" fill="#C85028" stroke="#141413" stroke-width="2" />
+    <polygon points="32,14 48,22 32,30 16,22" fill="#FAF8F4" stroke="#141413" stroke-width="1.5" />
+    <polygon points="16,22 32,30 32,44 16,36" fill="#FDBA74" stroke="#141413" stroke-width="1.5" />
+    <polygon points="48,22 32,30 32,44 48,36" fill="#141413" stroke="#141413" stroke-width="1.5" />
+    <text x="64" y="34" fill="#FAF8F4" font-family="monospace" font-size="13.5" font-weight="900" letter-spacing="1">LIVE PORTFOLIO  ↗</text>
+  </g>
+
+  
+  <g id="repos" class="btn">
+    <rect x="8" y="8" width="266" height="54" fill="#141413" />
+    <rect x="2" y="2" width="266" height="54" fill="#1D4ED8" stroke="#141413" stroke-width="2" />
+    <polygon points="32,14 48,22 32,30 16,22" fill="#FAF8F4" stroke="#141413" stroke-width="1.5" />
+    <polygon points="16,22 32,30 32,44 16,36" fill="#93C5FD" stroke="#141413" stroke-width="1.5" />
+    <polygon points="48,22 32,30 32,44 48,36" fill="#141413" stroke="#141413" stroke-width="1.5" />
+    <text x="64" y="34" fill="#FAF8F4" font-family="monospace" font-size="13.5" font-weight="900" letter-spacing="1">SYSTEM REPOS  ↗</text>
+  </g>
+
+  
+  <g id="ieee" class="btn">
+    <rect x="8" y="8" width="266" height="54" fill="#141413" />
+    <rect x="2" y="2" width="266" height="54" fill="#059669" stroke="#141413" stroke-width="2" />
+    <polygon points="32,14 48,22 32,30 16,22" fill="#FAF8F4" stroke="#141413" stroke-width="1.5" />
+    <polygon points="16,22 32,30 32,44 16,36" fill="#6EE7B7" stroke="#141413" stroke-width="1.5" />
+    <polygon points="48,22 32,30 32,44 48,36" fill="#141413" stroke="#141413" stroke-width="1.5" />
+    <text x="64" y="34" fill="#FAF8F4" font-family="monospace" font-size="13.5" font-weight="900" letter-spacing="1">IEEE XPLORE  ↗</text>
+  </g>
+
+  
+  <g id="email" class="btn">
+    <rect x="8" y="8" width="266" height="54" fill="#141413" />
+    <rect x="2" y="2" width="266" height="54" fill="#6D28D9" stroke="#141413" stroke-width="2" />
+    <polygon points="32,14 48,22 32,30 16,22" fill="#FAF8F4" stroke="#141413" stroke-width="1.5" />
+    <polygon points="16,22 32,30 32,44 16,36" fill="#DDD6FE" stroke="#141413" stroke-width="1.5" />
+    <polygon points="48,22 32,30 32,44 48,36" fill="#141413" stroke="#141413" stroke-width="1.5" />
+    <text x="64" y="34" fill="#FAF8F4" font-family="monospace" font-size="13.5" font-weight="900" letter-spacing="1">DISPATCH EMAIL  ↗</text>
+  </g>
+</svg>
